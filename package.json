@@ -36,14 +36,14 @@
   "devDependencies": {
     "@types/node": "26.6.11",
     "@types/yauzl": "3.4.0",
-    "get-stream": "6.0.1",
+    "get-stream": "7.0.1",
     "jest": "30.5.2",
     "np": "12.1.1",
     "runex": "0.4.1",
     "yauzl": "3.4.0"
   },
   "peerDependencies": {
-    "get-stream": "^6.0.1",
+    "get-stream": "^6.0.1 || ^7.0.0",
     "yauzl": ">=3.1.3"
   }
 }
